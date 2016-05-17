@@ -11,8 +11,9 @@ class Mamifero
 private:
     int Edad;
     int Peso;
+
 public:
-    //construcutor
+    //constructor
     Mamifero(int _Edad=0, int _Peso=0){Edad = _Edad; Peso = _Peso;}
     //consultores
     int GetEdad() const{return Edad;}
